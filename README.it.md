@@ -22,7 +22,7 @@ Manuali utente e schede tecniche di tutti i prodotti TerraTransfer. Selezionate 
 - Sensori di pressione (Piezo tipo 0312, Ceramico tipo 0420)
 - Antenne 4G (elicoidale 45 mm e 76 mm, a stilo 280 mm)
 - Software Sensormanager
-- BLX Dashboard
+- Aquatos Field (app per configurazione e lettura sul posto)
 
 ### Aiuto e contatto
 

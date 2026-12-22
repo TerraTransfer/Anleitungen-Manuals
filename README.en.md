@@ -23,7 +23,7 @@ User manuals and datasheets for all TerraTransfer products. Pick your language a
 - Aquatos Radar (radar level sensor, type 0470)
 - 4G antennas (Helical 45 mm and 76 mm, Rod 280 mm)
 - Sensormanager software
-- BLX Dashboard
+- Aquatos Field (app for on-site setup and readout)
 
 ### Help & contact
 

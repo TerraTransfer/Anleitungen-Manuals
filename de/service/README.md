@@ -16,7 +16,7 @@ Produktübergreifende Service-Dokumente: RMA-Formulare und Diagnose-Leitfäden f
 | `leitfaeden/…_Messdaten_DE.pdf` | TT-LF-001-DE | Plausibilität der Messdaten (Tarierung, Einheit, Sprünge) |
 | `leitfaeden/…_Sensor-Stoerung_DE.pdf` | TT-LF-002-DE | Sensor-Diagnose (Verkabelung, OSX-Adapter, SDI-12, Quertest) |
 | `leitfaeden/…_Mobilfunk_DE.pdf` | TT-LF-003-DE | LTE-M / NB-IoT-Diagnose des Aquatos Web LTX |
-| `leitfaeden/…_Bluetooth_DE.pdf` | TT-LF-004-DE | BLE-Verbindungsaufbau über die BLX-App |
+| `leitfaeden/…_Bluetooth_DE.pdf` | TT-LF-004-DE | Bluetooth-Verbindungsaufbau mit Aquatos Field |
 
 ## Quelldokumente
 

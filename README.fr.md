@@ -22,7 +22,7 @@ Manuels d'utilisation et fiches techniques de tous les produits TerraTransfer. C
 - Capteurs de pression (Piézo type 0312, Céramique type 0420)
 - Antennes 4G (hélicoïdale 45 mm et 76 mm, fouet 280 mm)
 - Logiciel Sensormanager
-- BLX Dashboard
+- Aquatos Field (application de configuration et de lecture sur site)
 
 ### Aide & contact
 
